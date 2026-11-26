@@ -1,0 +1,24 @@
+prefix: "&8[&aEK&8] &r"
+
+help.header: "&7Everkeep &8- &7NowHere Studios"
+help.reload: "&b/everkeep reload &8- &7Reload configuration"
+help.give: "&b/everkeep give <totem> [player] &8- &7Give a totem"
+help.list: "&b/everkeep list &8- &7List loaded totems"
+help.help: "&b/everkeep help &8- &7Show this help"
+
+no-permission: "&cYou do not have permission to do that."
+reload.success: "&aConfiguration reloaded. Loaded {count} totems."
+reload.error: "&eConfiguration reloaded with errors. Check the console."
+reload.failed: "&cReload failed: {error}"
+
+give.usage: "&7Usage: /everkeep give <totem> [player]"
+give.not-found: "&cTotem not found: {totem}"
+give.console-usage: "&cConsole usage: /everkeep give <totem> <player>"
+give.given: "&aGave {player} the totem: {totem}"
+
+list.empty: "&7No totems are currently loaded."
+list.header: "&7Loaded totems: {totems}"
+
+console.startup.tagline: "Death protection totem · maintained by NowHere Studios"
+console.startup.loaded: "Loaded {count} totems."
+console.disabled: "Everkeep has been disabled."

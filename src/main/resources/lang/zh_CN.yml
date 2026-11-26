@@ -1,0 +1,24 @@
+prefix: "&8[&aEK&8] &r"
+
+help.header: "&7Everkeep &8- &7NowHere Studios"
+help.reload: "&b/everkeep reload &8- &7重载配置"
+help.give: "&b/everkeep give <图腾> [玩家] &8- &7发放图腾"
+help.list: "&b/everkeep list &8- &7列出图腾"
+help.help: "&b/everkeep help &8- &7显示帮助"
+
+no-permission: "&c没有权限。"
+reload.success: "&a配置重载完成，共 {count} 个图腾。"
+reload.error: "&e配置已重载，但存在错误，请查看控制台。"
+reload.failed: "&c重载失败: {error}"
+
+give.usage: "&7用法: /everkeep give <图腾名称> [玩家]"
+give.not-found: "&c找不到图腾: {totem}"
+give.console-usage: "&c控制台用法: /everkeep give <图腾名称> <玩家>"
+give.given: "&a已给予 {player} 图腾: {totem}"
+
+list.empty: "&7当前没有可用的图腾。"
+list.header: "&7可用图腾: {totems}"
+
+console.startup.tagline: "死亡保护图腾 · 由 NowHere Studios 开发与维护"
+console.startup.loaded: "已加载 {count} 个图腾。"
+console.disabled: "Everkeep 已禁用。"
