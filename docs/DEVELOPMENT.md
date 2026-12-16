@@ -4,10 +4,13 @@
 
 - JDK 25+（项目用 JDK 26 构建）
 - Maven 3.9+
-- Paper API 26.3
+- Paper API 26.4 build 71-alpha
+- 测试运行时：Paper API 26.3 build 239-stable + MockBukkit v26.3
 
-> Paper 26.3 API / MockBukkit 的 class 文件版本是 69（Java 25），编译和测试需要 JDK 25+。  
-> 生成的插件是 Java 17 字节码，运行环境 Java 17+；26.3 服务端需要 Java 25+。
+> Paper 26.4 API / MockBukkit 的 class 文件版本是 69（Java 25），编译和测试需要 JDK 25+。  
+> 生成的插件是 Java 17 字节码，运行环境 Java 17+；26.4 服务端需要 Java 25+。
+>
+> MockBukkit 还没有 v26.4，因此主代码用 26.4 API 编译，测试运行时通过 surefire 单独加载 26.3 API。等 MockBukkit 发布 v26.4 后再把测试运行时切回去。
 
 ---
 
@@ -20,7 +23,7 @@ mvn package
 产物：
 
 ```text
-target/Everkeep-0.1.5.jar
+target/Everkeep-0.1.6.jar
 ```
 
 首次构建需要联网下载 Paper API、MockBukkit 和 Maven 插件。
@@ -33,7 +36,7 @@ target/Everkeep-0.1.5.jar
 mvn test
 ```
 
-当前：**28 项 MockBukkit 测试**（Paper 26.3 API），全部通过。
+当前：**28 项 MockBukkit 测试**（测试运行时为 26.3 API），全部通过。
 
 覆盖：
 
@@ -72,6 +75,7 @@ mvn test
 
 | 服务端 | 版本 | 内容 |
 | --- | --- | --- |
+| Paper | 26.4 build 71 | 启动、命令、0.1.6 |
 | Paper | 26.3 build 239 | 启动、迁移、命令 |
 | Purpur | 26.3 build 2655 | 启动、CraftEngine、7 图腾 |
 | Purpur | 1.21.4 build 2413 | 真机死亡 / 保留 / 防复制 |

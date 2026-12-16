@@ -142,7 +142,7 @@ public class Everkeep extends JavaPlugin implements Listener, CommandExecutor, T
         getLogger().info("==================================================");
         getLogger().info("  Everkeep " + version + "  |  NowHere Studios");
         getLogger().info(messages.plainDefault("console.startup.tagline"));
-        getLogger().info("  Paper / Purpur / Spigot 1.20.1 - 26.3");
+        getLogger().info("  Paper / Purpur / Spigot 1.20.1 - 26.4");
         getLogger().info("==================================================");
         getLogger().info(messages.plainDefault("console.startup.loaded", "count", String.valueOf(totems.size())));
     }

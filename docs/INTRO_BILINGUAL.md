@@ -71,7 +71,8 @@ plugins/Everkeep/lang/en_US.yml
 
 ### 兼容性
 
-- Paper / Purpur 1.20.1、1.21.4、26.3：实测
+- Paper 1.20.1、1.21.4、26.3、26.4：实测
+- Purpur 1.20.1、1.21.4、26.3：实测
 - Spigot 1.20.1+：Bukkit API 理论兼容，未完整真机回归
 - CraftEngine 26.9.2：可选
 - ItemsAdder：可选，反射兼容
@@ -80,13 +81,13 @@ plugins/Everkeep/lang/en_US.yml
 
 ### 从 NHTotem 升级
 
-Everkeep 0.1.5 会自动读取 `plugins/NHTotem/config.yml`，复制到 `plugins/Everkeep/config.yml`。旧图腾物品里的 PDC 标记继续识别，`/nhtotem`、`/qcyreload`、`/gettotem` 也仍然可用。
+Everkeep 0.1.6 会自动读取 `plugins/NHTotem/config.yml`，复制到 `plugins/Everkeep/config.yml`。旧图腾物品里的 PDC 标记继续识别，`/nhtotem`、`/qcyreload`、`/gettotem` 也仍然可用。
 
 首次启动时不要先删 `plugins/NHTotem`，让插件完成配置复制。
 
 ### 安装
 
-1. 停服，把 `Everkeep-0.1.5.jar` 放进 `plugins/`。
+1. 停服，把 `Everkeep-0.1.6.jar` 放进 `plugins/`。
 2. 启动服务器。
 3. 编辑 `plugins/Everkeep/config.yml`。
 4. 执行 `/everkeep reload`。
@@ -171,7 +172,8 @@ Permissions default to OP only. Players do not need a permission to trigger a to
 
 ### Compatibility
 
-- Paper / Purpur 1.20.1, 1.21.4, 26.3: tested
+- Paper 1.20.1, 1.21.4, 26.3, 26.4: tested
+- Purpur 1.20.1, 1.21.4, 26.3: tested
 - Spigot 1.20.1+: built on the Bukkit API, not fully regression-tested
 - CraftEngine 26.9.2: optional
 - ItemsAdder: optional, reflection-based
@@ -180,13 +182,13 @@ Permissions default to OP only. Players do not need a permission to trigger a to
 
 ### Upgrading from NHTotem
 
-Everkeep 0.1.5 reads `plugins/NHTotem/config.yml` and copies it to `plugins/Everkeep/config.yml`. Existing items with the old PDC key keep working, and `/nhtotem`, `/qcyreload`, and `/gettotem` remain available.
+Everkeep 0.1.6 reads `plugins/NHTotem/config.yml` and copies it to `plugins/Everkeep/config.yml`. Existing items with the old PDC key keep working, and `/nhtotem`, `/qcyreload`, and `/gettotem` remain available.
 
 Do not delete `plugins/NHTotem` before the first start. Let Everkeep copy the config first.
 
 ### Installation
 
-1. Stop the server and put `Everkeep-0.1.5.jar` into `plugins/`.
+1. Stop the server and put `Everkeep-0.1.6.jar` into `plugins/`.
 2. Start the server.
 3. Edit `plugins/Everkeep/config.yml`.
 4. Run `/everkeep reload`.

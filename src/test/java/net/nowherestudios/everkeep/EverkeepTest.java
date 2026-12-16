@@ -39,7 +39,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * 在真实的 Paper 26.3 API 上验证图腾的死亡逻辑。
+ * 在真实的 Paper 26.3/26.4 API 上验证图腾的死亡逻辑。
  *
  * <p>MockBukkit 4.x 的“按 Class 加载”要求插件来自 jar，因此这里把 target/classes
  * 重新打成一个临时 jar（替换 config.yml）再加载，等价于服务器里加载插件的过程。</p>

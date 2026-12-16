@@ -1,9 +1,9 @@
 # Everkeep × CraftEngine 图腾教程包 v1.2
 
-适用：**CraftEngine 26.9.2+**、**Everkeep 0.1.5+**  
+适用：**CraftEngine 26.9.2+**、**Everkeep 0.1.6+**  
 内容：7 个 16×16 不死图腾材质 + 7 套功能预设 + `items.yml` + Everkeep 示例配置。
 
-> Everkeep 0.1.5 起，图腾触发动画会自动使用对应颜色材质（临时切主手播放，结束立即还原）。
+> Everkeep 0.1.6 起，图腾触发动画会自动使用对应颜色材质（临时切主手播放，结束立即还原）。
 >
 > 资源包命名空间仍然是 `nhtotem_tutorial`，这样旧配置和已经发出去的物品不用改。
 

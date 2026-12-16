@@ -21,7 +21,7 @@ Everkeep（永守）是一个死亡保护插件。玩家死亡时，如果背包
 
 ## 快速开始
 
-1. 停服，把 `Everkeep-0.1.5.jar` 放进 `plugins/`。
+1. 停服，把 `Everkeep-0.1.6.jar` 放进 `plugins/`。
 2. 启动服务器。
 3. 编辑 `plugins/Everkeep/config.yml`。
 
@@ -54,13 +54,13 @@ material: TOTEM_OF_UNDYING
 
 ## 从旧版升级
 
-Everkeep 0.1.5 会自动读取 `plugins/NHTotem/config.yml`，并复制到 `plugins/Everkeep/config.yml`。旧图腾物品里的 PDC 标记也会继续识别。
+Everkeep 0.1.6 会自动读取 `plugins/NHTotem/config.yml`，并复制到 `plugins/Everkeep/config.yml`。旧图腾物品里的 PDC 标记也会继续识别。
 
 `/nhtotem`、`/qcyreload`、`/gettotem` 仍然可用，旧权限节点也做了兼容。公开文档只写新命令，旧命令只是给升级中的服务器留一条退路。
 
 ## 兼容性
 
-Paper 和 Purpur 的 1.20.1、1.21.4、26.3 都实际跑过。Spigot 走的是同一套 Bukkit API，理论上能用，但我没在上面做同样的真机死亡测试。如果遇到问题，带上服务端版本和配置里的对应段落开 issue。
+Paper 的 1.20.1、1.21.4、26.3、26.4 都实际跑过；Purpur 测过 1.20.1、1.21.4、26.3。Spigot 走的是同一套 Bukkit API，理论上能用，但我没在上面做同样的真机死亡测试。如果遇到问题，带上服务端版本和配置里的对应段落开 issue。
 
 Folia 不支持。
 
@@ -109,6 +109,7 @@ material: "IA:namespace:item_id"
 - [常见问题](docs/FAQ.md)
 - [开发与测试](docs/DEVELOPMENT.md)
 - [中英双语介绍](docs/INTRO_BILINGUAL.md)
+- [0.1.6 更新说明](docs/RELEASE_NOTES_0.1.6.md)
 - [English introduction](docs/INTRO_EN.md)
 - [CraftEngine 教程包](docs/craftengine-tutorial/everkeep_tutorial/README.md)
 
@@ -121,7 +122,7 @@ mvn package
 mvn test
 ```
 
-当前 0.1.5，28 项 MockBukkit 测试通过。
+当前 0.1.6，28 项 MockBukkit 测试通过。MockBukkit 还没有 26.4 版本，所以自动化测试运行时仍为 26.3；主代码用 26.4 API 编译。
 
 ## License
 

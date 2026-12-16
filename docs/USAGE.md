@@ -6,7 +6,7 @@
 
 ## 1. 环境要求
 
-- 服务端：Paper / Purpur / Spigot 1.20.1 – 26.3
+- 服务端：Paper 1.20.1 – 26.4 / Purpur 1.20.1 – 26.3 / Spigot 1.20.1+
 - Java：17+；Minecraft 26.1+ 服务端需要 Java 25+
 - 可选：CraftEngine 26.9.2+ 或 ItemsAdder
 
@@ -17,7 +17,7 @@
 1. 停服。
 2. 删除同名旧 Everkeep jar：
    - `Everkeep-*.jar`
-3. 把 `Everkeep-0.1.5.jar` 放进 `plugins/`。
+3. 把 `Everkeep-0.1.6.jar` 放进 `plugins/`。
 4. 启动服务器。
 5. 打开 `plugins/Everkeep/config.yml`，按 [配置说明](CONFIGURATION.md) 修改。
 6. 执行 `/everkeep reload`。

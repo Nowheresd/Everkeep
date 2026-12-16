@@ -22,7 +22,7 @@ There are two death-event details that are easy to miss:
 ## Quick start
 
 1. Stop the server.
-2. Put `Everkeep-0.1.5.jar` into `plugins/`.
+2. Put `Everkeep-0.1.6.jar` into `plugins/`.
 3. Start the server.
 4. Edit `plugins/Everkeep/config.yml`.
 
@@ -55,13 +55,13 @@ Totem names can contain spaces. If you leave out the player name, the command gi
 
 ## Upgrading from NHTotem
 
-Everkeep 0.1.5 reads `plugins/NHTotem/config.yml` automatically and copies it to `plugins/Everkeep/config.yml`. Existing totem items keep working because the old PDC keys are still recognized.
+Everkeep 0.1.6 reads `plugins/NHTotem/config.yml` automatically and copies it to `plugins/Everkeep/config.yml`. Existing totem items keep working because the old PDC keys are still recognized.
 
 `/nhtotem`, `/qcyreload`, and `/gettotem` still work, and the old permission nodes map to the new ones. They are compatibility paths for servers that are upgrading; the public docs only use the new commands.
 
 ## Compatibility
 
-I have tested Everkeep on Paper and Purpur 1.20.1, 1.21.4, and 26.3. It is built against the Bukkit API, so Spigot should work too, but I have not run the same in-game death tests on Spigot. If something breaks there, please open an issue with the server version and the relevant part of your config.
+I have tested Everkeep on Paper 1.20.1, 1.21.4, 26.3, and 26.4, and on Purpur 1.20.1, 1.21.4, and 26.3. It is built against the Bukkit API, so Spigot should work too, but I have not run the same in-game death tests on Spigot. If something breaks there, please open an issue with the server version and the relevant part of your config.
 
 Folia is not supported.
 
